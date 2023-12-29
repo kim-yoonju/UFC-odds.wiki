@@ -8,9 +8,9 @@ https://www.kaggle.com/datasets/rajeevw/ufcdata
 
 # Data preprocessing
 1. changing date
-2. delete unnecessary feature
->1) current streak
->2) gender
+2. delete unnecessary feature> 
+1) current streak
+2) gender
 3. class mapping 
 >1) player's name
 >2) stance, title_bout, Winner, rank
