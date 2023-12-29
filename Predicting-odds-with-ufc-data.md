@@ -24,7 +24,7 @@ https://www.kaggle.com/datasets/rajeevw/ufcdata
 > 1) underfitting or overfitting
 > 2) select data
 2. classification: winner
-3. regression: with winner data> 
+3. regression: with winner data
 > 1) train data
 > 2) test data
 
