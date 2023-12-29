@@ -21,12 +21,12 @@ https://www.kaggle.com/datasets/rajeevw/ufcdata
 
 # Machine learning model
 1. regression: player's odds
-1) underfitting or overfitting
-2) select data
+> 1) underfitting or overfitting
+> 2) select data
 2. classification: winner
 3. regression: with winner data> 
-1) train data
-2) test data
+> 1) train data
+> 2) test data
 
 # Conclusion
 It seems difficult to predict the odds only with the ufc data.
