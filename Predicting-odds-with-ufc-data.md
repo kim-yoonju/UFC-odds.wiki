@@ -8,10 +8,10 @@ https://www.kaggle.com/datasets/rajeevw/ufcdata
 
 # Data preprocessing
 1. changing date
-2. delete unnecessary feature> 
+2. delete unnecessary feature
 > 1) current streak
 > 2) gender
-3. class mapping> 
+3. class mapping
 > 1) player's name
 > 2) stance, title_bout, Winner, rank
 > 3) delete NULL, NAN
@@ -20,7 +20,7 @@ https://www.kaggle.com/datasets/rajeevw/ufcdata
 6. weight, height, reach mapping
 
 # Machine learning model
-1. regression: player's odds> 
+1. regression: player's odds
 1) underfitting or overfitting
 2) select data
 2. classification: winner
